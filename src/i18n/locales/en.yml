@@ -9,9 +9,9 @@ nav:
   language: 繁體中文
   toggleTheme: Toggle theme
 home:
-  title: I am Alex Chen and I do code
+  title: I am inogai and I do code
   subtitle: inogai
-  description: Computer Engineering Student at HKUST. Frontend, Scripting and AI Agents. Dotfiles ricing.
+  description: Just an average coder. Frontend, Scripting and AI Agents. Dotfiles ricing.
 blog:
   title: Blog
   welcome: Welcome to the blog! Here you can find articles on various topics.

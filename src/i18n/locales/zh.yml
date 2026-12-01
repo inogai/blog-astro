@@ -9,9 +9,9 @@ nav:
   language: English
   toggleTheme: 切換主題
 home:
-  title: I am Alex Chen and I do code.
+  title: I am inogai and I do code.
   subtitle: inogai
-  description: HKUST 電腦工程系學生。前端、腳本和 AI Agent。Dotfiles ricing。
+  description: 一個普通的敲代碼的。前端、腳本和 AI Agent。Dotfiles ricing。
 blog:
   title: 部落格
   welcome: 歡迎來到部落格！這裡你可以找到各種主題的文章。
